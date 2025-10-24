@@ -1,0 +1,341 @@
+.for_title h1 {
+        font-size: 30px;
+    }
+.for_title h2 {
+        font-size: 30px;
+    }
+.navbar {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navbar i {
+    font-size: 45px;
+}
+.first_page {
+    width: 100%;
+    height: 1150px;
+    padding: 100px;
+    box-sizing: border-box;
+}
+.for_title {
+    width: 100%;
+    height: 17%;
+    font-family: sans-serif;
+}
+.for_title h1 {
+    font-size: 70px;
+    margin: 0;
+}
+.for_title h2 {
+    font-size: 60px;
+    color: rgb(106,158,192);
+    margin: 0;
+}
+.for_content {
+    width: 100%;
+    height: 83%;
+    padding-left: 300px;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.for_img {
+    width: 100%;
+    height: 48%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.for_img img {
+    height: 100%;
+    width: 24%;
+    object-fit: cover;
+}
+.for_ul {
+    width: 100%;
+    height: 48%;
+}
+.for_ul ul {
+    height: 100%;
+}
+.for_ul li::marker {
+    color: green;
+}
+.for_ul li {
+    font-family: sans-serif;
+    font-weight: 900;
+    height: 20%;
+    font-size: 18px;
+}
+.sec_page {
+    width: 100%;
+    height: fit-content;
+    background-color: rgb(73,163,215);
+    padding: 100px 275px;
+    box-sizing: border-box;
+}
+.for_text {
+    width: 100%;
+    height: fit-content;
+    font-family: sans-serif;
+    text-align: center;
+    color: white;
+}
+.for_text h1 {
+    font-size: 70px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+.for_text p {
+    line-height: 2;
+    font-size: 18px;
+}
+.for_text div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: fit-content;
+    gap: 30px;
+}
+.leftbut {
+    border: none;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-weight: 900;
+    padding:  14px 40px;
+    margin-bottom: 100px;
+}
+.rightbut {
+    border: 2px solid;
+    border-radius: 5px;
+    background-color: transparent;
+    color: white;
+    font-weight: 900;
+    padding: 14px 40px;
+    margin-bottom: 100px;
+}
+.third_page {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    padding: 0 400px;
+    box-sizing: border-box;
+}
+.just_pos {
+    width: 100%;
+    height: 120%;
+    transform: translateY(-20%);
+}
+.just_pos img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.forth_page {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 50px 150px;
+    box-sizing: border-box;
+}
+.lefttext,
+.righttext {
+    width: 45%;
+    height: fit-content;
+    text-align: center;
+    font-family: sans-serif;
+}
+.lefttext p,
+.righttext p {
+    font-size: 18px;
+    line-height: 2;
+}
+.fifth_page {
+    width: 100%;
+    height: 1150px;
+    padding: 100px;
+    box-sizing: border-box;
+}
+.for_title1 {
+    width: 100%;
+    height: 17%;
+    font-family: sans-serif;
+}
+.for_title1 h1 {
+    font-size: 70px;
+    margin: 0;
+}
+.mec_padding {
+    width: 100%;
+    height: 83%;
+    padding-left: 500px;
+    box-sizing: border-box;
+}
+.for_boxes {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.box {
+    width: 100%;
+    height: 28%;
+    display: flex;
+    justify-content: space-between;
+}
+.numbers {
+    background-color: rgb(75,162,212);
+    width: 20%;
+    height: 100%;
+    background-color: rgb(73,163,215);
+    text-align: center;
+    align-content: center;
+    font-family: sans-serif;
+    color: white;
+}
+.numbers h1 {
+    font-size: 90px;
+    margin: 0;
+}
+.number_text {
+    padding: 20px;
+    box-sizing: border-box;
+    width: 75%;
+    height: 100%;
+    font-family: sans-serif;
+}
+.number_text p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+.six_page {
+    width: 100%;
+    height: 700px;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 100px;
+    box-sizing: border-box;
+}
+.box1, .box2, .box3, .box4 {
+    width: 25%;
+    height: 50%;
+}
+.box5, .box6, .box7 {
+    width: 33.3%;
+    height: 50%;
+}
+.six_page img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.box2 {
+    text-align: center;
+    align-content: center;
+    font-family: sans-serif;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: rgb(248,248,248);
+}
+.box3 {
+    background-color: rgb(242,242,242);
+    font-family: sans-serif;
+    text-align: center;
+    align-content: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.box3 p {
+    font-size: 22px;
+    line-height: 1.5;
+}
+.seven_page {
+    width: 100%;
+    height: 1000px;
+    padding: 100px;
+    box-sizing: border-box;
+}
+.for_title2 {
+    width: 100%;
+    height: 20%;
+    font-family: sans-serif;
+}
+.for_title2 h2 {
+    color: rgb(73,163,215);
+}
+.for_title2 h1,
+.for_title2 h2 {
+    font-size: 70px;
+    margin: 0;
+}
+.for_content1 {
+    width: calc(100% - 400px);
+    height: 80%;
+    padding-left:400px ;
+}
+.for_box {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9%;
+}
+.fullbox {
+    width: 45%;
+    height: 100%;
+    padding: 25px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: sans-serif;
+}
+.fullbox img {
+    object-fit: cover;
+    width: 50%;
+    height: 40%;
+}
+.fullbox p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+.fullbox h1 {
+    font-size: 35px;
+}
+.eight_page {
+    width: 100%;
+    height: fit-content;
+    padding: 200px;
+    box-sizing: border-box;
+    background-image: url(images/closeup-shot-modern-residential-apartment-building.jpg);
+    background-size: cover;
+}
+.lastdiv {
+    border: none;
+    border-radius: 10px;
+    width: 100%;
+    height: fit-content;
+    background-color: white;
+    padding: 50px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: sans-serif;
+}
+.lastdiv h1 {
+    color: rgb(73,163,215);
+    font-size: 60px;
+}
+.lastdiv p {
+    font-weight: 900;
+    line-height: 2;
+    font-size: 25px;
+}
+.lastdiv h2 {
+    font-size: 25px;
+}

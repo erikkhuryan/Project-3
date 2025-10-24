@@ -1,0 +1,645 @@
+@media (max-width:1440px) {
+    .navbar i {
+        font-size: 40px;
+    }
+    .first_page {
+        height: 1000px;
+        padding: 75px;
+    }
+    .for_content {
+        padding-left: 250px;
+    }
+    .for_title h1 {
+        font-size: 60px;
+    }
+    .sec_page {
+        padding: 75px 200px;
+    }
+    .for_text h1 {
+        font-size: 60px;
+    }
+    .third_page {
+        padding: 0 250px;
+    }
+    .fifth_page {
+        height: 1000px;
+        padding: 75px;
+    }
+    .for_title1 {
+        height: 20%;
+    }
+    .for_title1 h1 {
+        font-size: 60px;
+    }
+    .mec_padding {
+        height: 80%;
+        padding-left: 300px;
+    }
+    .numbers h1 {
+        font-size: 80px;
+    }
+    .number_text p {
+        font-size: 18px;
+    }
+    .six_page {
+        height: 600px;
+    }
+    .box3 p {
+        font-size: 20px;
+    }
+    .seven_page {
+        padding: 75px;
+    }
+    .fullbox img {
+        width: 70%;
+    }
+    .for_title2 h1,
+    .for_title2 h2 {
+        font-size: 60px;
+    }
+    .for_content1 {
+        width: calc(100% - 300px);
+        padding-left: 300px;
+    }
+    .eight_page {
+        padding: 150px;
+    }
+}
+@media (max-width:1200px) {
+    .navbar i {
+        font-size: 35px;
+    }
+    .first_page {
+        height: 900px;
+        padding: 50px;
+    }
+    .for_title h1 {
+        font-size: 50px;
+    }
+    .for_title h2 {
+        font-size: 50px;
+    }
+    .for_content {
+        padding-left: 150px;
+    }
+    .for_ul li {
+        font-size: 17px;
+    }
+    .sec_page {
+        padding: 50px 150px;
+    }
+    .for_text h1 {
+        font-size: 50px;
+    }
+    .for_text p {
+        font-size: 17px;
+    }
+    .third_page {
+        height: 400px;
+        padding: 0 200px;
+    }
+    .forth_page {
+        padding: 50px 100px;
+    }
+    .lefttext p,
+    .righttext p {
+        font-size: 17px;
+    }
+    .fifth_page {
+        height: 800px;
+        padding: 50px;
+    }
+    .for_title1 h1 {
+        font-size: 50px;
+    }
+    .mec_padding {
+        padding-left: 200px;
+    }
+    .numbers h1 {
+        font-size: 70px;
+    }
+    .number_text p {
+        font-size: 17px;
+    }
+    .six_page {
+        padding: 0 50px;
+    }
+    .box2 h1 {
+        font-size: 29px;
+    }
+    .seven_page {
+        height: 850px;
+        padding: 50px;
+    }
+    .for_title2 h1,
+    .for_title2 h2 {
+        font-size: 50px;
+    }
+    .for_content1 {
+        width: calc(100% - 200px);
+        padding-left:200px ;
+    }
+    .for_box {
+        gap: 5%;
+    }
+    .fullbox {
+        width: 47%;
+    }
+    .fullbox img {
+        width: 70%;
+    }
+    .fullbox p {
+        font-size: 19px;
+    }
+    .eight_page {
+        padding: 100px;
+    }
+    .lastdiv h1 {
+        margin: 0;
+    }
+    .lastdiv p {
+        font-size: 22px;
+    }
+}
+@media (max-width:992px) {
+    .navbar i {
+        font-size: 30px;
+    }
+    .first_page {
+        height: 1000px;
+        padding: 30px;
+    }
+    .for_title {
+        text-align: center;
+    }
+    .for_content {
+        width: 100%;
+        height: 83%;
+        padding-left: 0;
+    }
+    .for_img {
+        width: 100%;
+        height: 75%;
+    }
+    .for_img img {
+        height: 48%;
+        width: 49%;
+    }
+    .for_ul {
+        height: 23%;
+    }
+    .for_ul li {
+        font-size: 18px;
+    }
+    .sec_page {
+        padding: 50px;
+    }
+    .third_page {
+        padding: 0 50px;
+    }
+    .forth_page {
+        padding: 50px;
+    }
+    .lefttext p,
+    .righttext p {
+        font-size: 16px;
+    }
+    .fifth_page {
+        height: 700px;
+        padding: 30px;
+    }
+    .for_title1 h1 {
+        font-size: 40px;
+    }
+    .mec_padding {
+        padding-left: 0;
+    }
+    .for_boxes {
+        gap: 40px;
+    }
+    .numbers h1 {
+        font-size: 60px;
+    }
+    .number_text p {
+        font-size: 16px;
+    }
+    .six_page {
+        height: 800px;
+        padding: 0 30px;
+    }
+    .box1, .box2, .box3 {
+        width: 33.3%;
+        height: 33.3%;
+    }
+    .box4, .box5 {
+        width: 50%;
+        height: 33.3%;
+    }
+    .box6, .box7 {
+        width: 50%;
+        height: 33.3%;
+    }
+    .seven_page {
+        height: 850px;
+        padding: 50px;
+    }
+    .for_title2 {
+        height: 15%;
+        text-align: center;
+    }
+    .for_title2 h1,
+    .for_title2 h2 {
+        font-size: 40px;
+    }
+    .for_content1 {
+        width: 100%;
+        height: 85%;
+        padding-left:0 ;
+    }
+    .for_box {
+        width: 100%;
+        gap: 5%;
+    }
+    .fullbox {
+        width: 47%;
+    }
+    .fullbox img {
+        width: 70%;
+    }
+    .fullbox p {
+        font-size: 18px;
+    }
+    .eight_page {
+        padding: 50px;
+    }
+    .lastdiv p {
+        font-size: 19px;
+    }
+}
+@media (max-width:768px) {
+    .navbar i {
+        font-size: 30px;
+    }
+    .first_page {
+        height: 1500px;
+        padding: 30px;
+    }
+    .for_title {
+        height: 8%;
+    }
+    .for_title h1 {
+        font-size: 40px;
+    }
+    .for_title h2 {
+        font-size: 40px;
+    }
+    .for_content {
+        height: 92%;
+    }
+    .for_img img {
+        height: 24%;
+        width: 100%;
+    }
+    .for_ul {
+        width: 100%;
+        height: 23%;
+    }
+    .for_ul li {
+        font-size: 16px;
+    }
+    .sec_page {
+        padding: 30px;
+    }
+    .for_text h1 {
+        font-size: 40px;
+    }
+    .for_text p {
+        font-size: 16px;
+    }
+    .third_page {
+        padding: 0 30px;
+    }
+    .leftbut {
+        padding:  14px 35px;
+    }
+    .rightbut {
+        padding: 14px 35px;
+    }
+    .forth_page {
+        padding: 30px;
+        gap: 30px;
+    }
+    .lefttext,
+    .righttext {
+        width: 100%;
+    }
+    .for_title1 {
+        height: 17%;
+        text-align: center;
+    }
+    .for_title1 h1 {
+        font-size: 40px;
+    }
+    .mec_padding {
+        height: 83%;
+    }
+    .for_boxes {
+        width: 100%;
+        gap: 20px;
+    }
+    .box {
+        width: 100%;
+        height: 30%;
+    }
+    .numbers {
+        display: none;
+    }
+    .number_text {
+        background-color: rgb(75,162,212);
+        width: 100%;
+        color: white;
+        text-align: center;
+    }
+    .number_text p {
+        font-size: 15px;
+    }
+    .six_page {
+        height: 900px;
+    }
+    .box1, .box2, .box3, .box4, .box5, .box6 {
+        width: 50%;
+        height: 25%;
+    }
+    .box7 {
+        height: 25%;
+        width: 50%;
+        margin: auto;
+    }
+    .seven_page {
+        padding: 30px;
+    }
+    .fullbox {
+        padding: 0;
+    }
+    .fullbox img {
+        width: 90%;
+    }
+    .fullbox p {
+        font-size: 17px;
+    }
+    .eight_page {
+        padding: 30px;
+    }
+    .lastdiv h1 {
+        font-size: 50px;
+    }
+    .lastdiv p {
+        font-size: 16px;
+    }
+    .lastdiv h2 {
+        font-size: 22px;
+    }
+}
+@media (max-width:576px) {
+    .navbar i {
+        font-size: 25px;
+    }
+    .first_page {
+        height: 1400px;
+        padding: 10px 30px 30px 30px;
+    }
+    .for_title {
+        height: 6%;
+    }
+    .for_title h1 {
+        font-size: 30px;
+    }
+    .for_title h2 {
+        font-size: 30px;
+    }
+    .for_content {
+        width: 100%;
+        height: 94%;
+        gap: 0;
+    }
+    .for_img {
+        height: 78%;
+        gap: 10px;
+    }
+    .for_img img {
+        height: 24%;
+        width: 100%;
+    }
+    .for_ul {
+        height: 20%;
+    }
+    .for_ul li {
+        font-size: 15px;
+    }
+    .sec_page {
+        padding: 30px;
+    }
+    .for_text h1 {
+        font-size: 30px;
+    }
+    .for_text p {
+        font-size: 15px;
+    }
+    .third_page {
+        height: 300px;
+        padding: 0 30px;
+    }
+    .just_pos {
+        height: 130%;
+        transform: translateY(-25%);
+    }
+    .leftbut {
+        padding: 13px 31px;
+    }
+    .rightbut {
+        padding: 13px 31px;
+    }
+    .for_title1 {
+        height: 15%;
+    }
+    .for_title1 h1 {
+        font-size: 30px
+    }
+    .mec_padding {
+        height: 85%;
+    }
+    .numbers {
+        display: none;
+    }
+    .number_text {
+        padding: 10px;
+    }
+    .number_text p {
+        margin-top: 10px;
+        font-size: 15px;
+    }
+    .six_page {
+        height: 1100px;
+    }
+    .box1, .box2, .box3, .box4, .box5, .box6, .box7 {
+        width: 100%;
+        height: 14.28%;
+    }
+    .seven_page {
+        height: 1000px;
+        padding: 30px;
+    }
+    .for_title2 {
+        height: 10%;
+    }
+    .for_title2 h1,
+    .for_title2 h2 {
+        font-size: 30px;
+    }
+    .for_content1 {
+        height: 90%;
+    }
+    .for_box {
+        gap: 0;
+    }
+    .fullbox {
+        width:100%;
+        height: 50%;
+    }
+    .fullbox img P {
+        width: 90%;
+    }
+    .fullbox p {
+        font-size: 16px;
+    }
+    .fullbox h1 {
+        font-size: 27px;
+    }
+    .lastdiv h1 {
+        font: 40px;
+    }
+    .lastdiv p {
+        font-size: 15px;
+    }
+    .lastdiv h2 {
+        font-size: 20px;
+    }
+    .lastdiv {
+        padding: 35px;
+    }
+}
+@media (max-width:425px) {
+    .navbar i {
+        font-size: 20px;
+    }
+    .for_ul li {
+        font-size: 14px;
+    }
+    .for_title h1 {
+        font-size: 25px;
+    }
+    .for_title h2 {
+        font-size: 25px;
+    }
+    .sec_page {
+        padding: 30px;
+    }
+    .for_text h1 {
+        font-size: 25px;
+        margin-bottom: 15px;
+    }
+    .for_text p {
+        font-size: 14px;
+    }
+    .third_page {
+        height: 200px;
+        padding: 0 30px;
+    }
+    .just_pos {
+        height: 140%;
+        transform: translateY(-35%);
+    }
+    .for_text div {
+        gap: 10px;
+    }
+    .leftbut {
+        padding: 13px 28px;
+        font-size: 13px;
+        white-space: nowrap;
+    }
+    .rightbut {
+        padding: 13px 28px;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+    .lefttext h1,
+    .righttext h1 {
+        font-size: 25px;
+    }
+    .lefttext p,
+    .righttext p {
+        font-size: 14px;
+    }
+    .for_title1 {
+        height: 13%;
+    }
+    .for_title1 h1 {
+        font-size: 23px;
+    }
+    .mec_padding {
+        height: 87%;
+    }
+    .for_boxes {
+        gap: 15px;
+    }
+    .box {
+        height: 31%;
+    }
+    .number_text {
+        padding: 5px;
+    }
+    .number_text p {
+        font-size: 14px;
+    }
+    .box3 p {
+        font-size: 18px;
+    }
+    .box2 h1 {
+        font-size: 24px;
+    }
+    .for_title2 {
+        height: 7%;
+    }
+    .for_title2 h1,
+    .for_title2 h2 {
+        font-size: 25px;
+    }
+    .for_content1 {
+        height: 93%;
+    }
+    .fullbox {
+        width:100%;
+        height: 50%;
+    }
+    .fullbox img {
+        width: 100%;
+    }
+    .fullbox p {
+        font-size: 15px;
+    }
+    .fullbox h1 {
+        font-size: 25px;
+    }
+    .lastdiv h1 {
+        font-size: 30px;
+    }
+    .lastdiv p {
+        font-size: 14px;
+    }
+    .lastdiv h2 {
+        font-size: 18px;
+    }
+    .lastdiv {
+        padding: 20px;
+    }
+}
